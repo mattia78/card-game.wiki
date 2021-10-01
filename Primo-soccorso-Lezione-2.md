@@ -107,4 +107,6 @@ Da fare:
 * sdraiato con arti inferiori sollevati
 * bendaggio compressivo a più strati
 * laccio emostatico
-* turniquet. Tenerlo chiuso per una ventina di minuti
+* turniquet. Tenerlo chiuso per una ventina di minuti, poi allentare un po'. Posizionarlo sopra il gomito o sopra il ginocchio  
+
+**Emorragie esteriorizzate**
