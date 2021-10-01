@@ -41,4 +41,70 @@ Segni di pneumotorace:
 Cosa fare: 
 * se soffiante coprire e sigillare senza indugio    
 * se oggetto conficcato non estrarlo e favorire la stabilità.
-* se fuoriuscita di intestino non farlo 
+* se fuoriuscita di intestino non farlo rientrare. Coprire cin una vaschetta per mantenerlo 
+* posizione antishock o supina (concentrare il sangue negli organi nobili: cervello, cuore, polmoni)
+
+### Ferite infette
+Ogni ferita che non ha iniziato a cicatrizzare entro 48 ore è infetta.
+**infezione**  
+* dolor: dolore per alterazioni chimiche
+* rubor: arrossamento dovuto al sangue nella zona lesa
+* tumor: rigonfiamento
+* calor: aumento della temperatura
+* functio lesa: inibizione della funzionalità della zona  
+Segni e sintomi: formazione di pus, febbre, brividi  
+**Tetano**: ferita, entra la spora, i bacilli producono tossine  
+
+Sieroprofilassi.
+Spasmi ai muscoli masticatori - trisma mandibolare
+
+**Vaccinazione**    
+immunizzazione attiva, protezione preventiva, effetto ritardato. Protezione a lunga durata, anticorpi della memoria 
+
+**Sieroprofilassi**  
+immunizzazione passiva, protezione immediata
+protezione a breve durata
+
+### Apparato cardiocircolatorio  
+La parte destra del **cuore** non comunica con la parte sinistra  
+**valvola mitrale**   
+Il ventricolo sinistro è più forte del ventricolo destro  
+Il ventricolo destro si dilata negli anziani
+Pericardio - Peritonico - Pleure - Dura madre - Pia madre - Aracnoide (Le meningi sono 3)  
+# Arterie e vene  
+Arterie vasi che dal cuore vanno alla periferia  
+Vene vasi che dalla periferia vanno al cuore  
+Il **sangue** è un tessuto: A, B, AB, 0.  
+A e B sono antigeni  
+Fattore RH: proteina posta sopra il globulo rosso.
+RH+ può ricevere da tutti - RH- può ricevere solo da RH-
+
+Globuli rossi: l'unica cellula del nostro corpo senza nucleo
+Spermatozoi: l'unica cellula del nostro corpo che si muove da sola
+
+### Emorragie:
+* esterne
+* interne
+* esteriorizzate (interne ma trovano una via di fuga verso l'esterno)
+
+* Arteriose
+* Venose
+* Capillari
+* Miste
+* Semplici
+* Gravi
+* Gravissime  
+
+Gravità delle emorragie è data da due fattori: 
+1. quantità di sangue perduto
+2. tempo in cui esso viene perduto
+
+**Emorragie arteriosa**: il sangue zampilla, riproduce le pulsazioni cardiache
+**Emorragia venosa**: il sangue cola, fuoriuscite costanti
+
+Mi lavo le mani, mi metto i guanti. I guanti hanno una durata diversa a seconda del tipo di utilizzo e del tipo di guanti
+Da fare:  
+* sdraiato con arti inferiori sollevati
+* bendaggio compressivo a più strati
+* laccio emostatico
+* turniquet. Tenerlo chiuso per una ventina di minuti
