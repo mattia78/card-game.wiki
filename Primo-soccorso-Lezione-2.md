@@ -45,7 +45,7 @@ Cosa fare:
 * posizione antishock o supina (concentrare il sangue negli organi nobili: cervello, cuore, polmoni)
 
 ### Ferite infette
-Ogni ferita che non ha iniziato a cicatrizzare entro 48 ore è infetta.
+Ogni ferita che non ha iniziato a cicatrizzare entro 48 ore è infetta.  
 **infezione**  
 * dolor: dolore per alterazioni chimiche
 * rubor: arrossamento dovuto al sangue nella zona lesa
@@ -109,4 +109,32 @@ Da fare:
 * laccio emostatico
 * turniquet. Tenerlo chiuso per una ventina di minuti, poi allentare un po'. Posizionarlo sopra il gomito o sopra il ginocchio  
 
-**Emorragie esteriorizzate**
+### Emorragie esteriorizzate:
+* rinorragia: rottura dei vasi sanguigni. Può esserci perdita di liquido
+* epistassi
+* emoftoe: sangue dalla profondità della gola
+* emottisi: direttamente dalla bocca, lingua etc...
+* rettoragia: sangue non digerito 
+* melena: sangue digerito (feci scure e odoore naseabondo)
+* ematurie: emissione di sangue con le urine
+* metrorragia: sanguinamento che si verifica tra due mestruazioni  
+**Emorragie interne semplici:**
+* ecchimosi: contusione meno violenta
+* ematona: vaso sanguigno che sta perdendo sangue. Frutto di un trauma contusivo violento
+prima applicare ghiaccio poi impacchi caldo umidi dopo circa 48 ore. Le proteine si rompono con il calore  
+### Emorragie interne gravi
+Segni e sintomi:  
+* cosciente o incosciente
+* agitato o torpido  
+* pallido, sudato, freddo
+* respiro rapido e superficiale
+* polso debole e frequente
+* ha freddo
+* ha sete
+
+Primo soccorso:
+* Aterra cn arti sollevati (posizione antishock)
+* favorire la respirazine
+* coprire l'infortunato
+
+
